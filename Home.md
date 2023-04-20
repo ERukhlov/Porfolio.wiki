@@ -10,7 +10,7 @@
 
 ***
 
-Пользуюсь 
+В работе могу использовать
 * Postman
 * Qase.oi
 * Google Devtools
