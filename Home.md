@@ -10,7 +10,7 @@
 
 ***
 
-Мой стек
+Пользуюсь 
 * Postman
 * Qase.oi
 * Google Devtools
