@@ -18,4 +18,6 @@
 * HTML и CSS
 * SQL
 * Xmind
+* Miro
+* 
 
